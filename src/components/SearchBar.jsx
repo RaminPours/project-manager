@@ -4,7 +4,7 @@ export default function SearchBar({ value, onChange }) {
       <h2>Search Results</h2>
       <input
       type="text"
-      placeholder="Zoek een film..."
+      placeholder="Zoek een project..."
       value={value}
       onChange={(e) => onChange(e.target.value)}
     />      
