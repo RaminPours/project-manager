@@ -16,7 +16,7 @@ export default function AddProject({ onAddProject }) {
 
   return (
     <div>
-      <h2>Voeg projecten toe</h2>
+      <h2>Voeg projecten toe📑</h2>
       <form onSubmit={handleSubmit}>
         <input
           type="text"

@@ -26,7 +26,7 @@ export default function ProjectList({projects,onDeleteProject,onUpdateProject,})
   return (
     <div>
       <h2>Project List</h2>
-      <ul>
+      <ul className="ul">
         {projects.map((project) => (
           <li key={project.id}>
             {editingId === project.id ? (

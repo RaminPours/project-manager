@@ -48,7 +48,10 @@ function App() {
   return (
     <div className="App">
       <Header />
-      <SearchBar value={searchTerm} onChange={setSearchTerm} />
+      <SearchBar 
+        value={searchTerm} 
+        onChange={setSearchTerm} 
+      />
       <ProjectList
         projects={filteredProjects}
         onDeleteProject={deleteProject}
