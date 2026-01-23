@@ -62,7 +62,8 @@ ul, button {
 
 .ul {
     padding: 20px;
-    background-color: #28a74623;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
 }
 
 .buttons {
